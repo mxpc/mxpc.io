@@ -14,7 +14,7 @@
   "dependencies": {
     "@astrojs/starlight": "^0.38.1",
     "astro": "^6.0.1",
-    "sharp": "^0.34.2"
+    "sharp": "^0.35.1"
   },
   "engines": {
     "node": ">=22.0.0"
